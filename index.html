@@ -12,12 +12,13 @@
 html{color-scheme:dark}
 body{margin:0;background:radial-gradient(1200px 500px at 50% -150px,#14305a 0%,transparent 70%),var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .wrap{max-width:860px;margin:0 auto;padding:28px 20px 48px}
-header{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+header{display:grid;grid-template-columns:auto 1fr auto;align-items:center;column-gap:18px;row-gap:14px}
+header>div{min-width:0}
 .logo{width:76px;height:76px;flex:none;filter:drop-shadow(0 6px 18px rgba(0,0,0,.45))}
 .brand{font-size:2.1rem;font-weight:800;letter-spacing:.5px;margin:0}
 .brand b{color:var(--yellow)}
 .tag{margin:2px 0 0;color:var(--muted)}
-.tabs{margin-left:auto;display:flex;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px}
+.tabs{align-self:start;margin-top:6px;display:flex;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px}
 .tabs button{all:unset;cursor:pointer;padding:7px 14px;border-radius:999px;color:var(--muted);font-weight:600;font-size:.92rem}
 .tabs button:hover{color:var(--text)}
 .tabs button[aria-selected=true]{background:var(--blue);color:#fff}
@@ -50,7 +51,7 @@ li+li{margin-top:5px}
 kbd{background:#0d1117;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font:inherit;font-size:.88em}
 a{color:#7fb3ff}
 footer{margin-top:40px;color:var(--muted);font-size:.85rem;text-align:center}
-@media (max-width:560px){.tabs{margin-left:0}.brand{font-size:1.8rem}}
+@media (max-width:640px){header{grid-template-columns:auto 1fr}.tabs{grid-column:1/-1;justify-self:start;margin-top:0}.brand{font-size:1.8rem}}
 </style>
 </head>
 <body>
@@ -59,7 +60,7 @@ footer{margin-top:40px;color:var(--muted);font-size:.85rem;text-align:center}
 <svg class="logo" viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="lg1" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0A4FA8"/><stop offset=".44" stop-color="#004D98"/><stop offset=".56" stop-color="#A50044"/><stop offset="1" stop-color="#8E0039"/></linearGradient><linearGradient id="lg2" x1="0" y1="128" x2="0" y2="384" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFD93B"/><stop offset="1" stop-color="#F5B800"/></linearGradient></defs><circle cx="256" cy="256" r="256" fill="url(#lg1)"/><path d="M188,128 L404,256 L188,384 Z" fill="url(#lg2)" stroke="url(#lg2)" stroke-width="22" stroke-linejoin="round"/><path fill="#111" d="M227.52 265.36V222.44H242.56V265.36Q242.56 271.64 239.7 276.23Q236.84 280.83 231.96 283.35Q227.09 285.86 221.03 285.86Q214.76 285.86 209.88 283.75Q205 281.65 202.23 277.27Q199.46 272.88 199.46 266.09H214.58Q214.58 269.27 215.31 271.06Q216.04 272.84 217.48 273.55Q218.92 274.26 221.03 274.26Q223.09 274.26 224.53 273.21Q225.97 272.15 226.74 270.15Q227.52 268.16 227.52 265.36ZM322.74 261.37Q322.56 265.92 321.4 270.3Q320.24 274.69 317.9 278.21Q315.56 281.73 311.97 283.82Q308.38 285.9 303.36 285.9Q300.65 285.9 298.39 284.96Q296.14 284.01 294.53 282.25Q292.92 280.49 292.08 278Q291.24 275.5 291.41 272.41L293.6 247.19H303.27L301.12 272.41Q300.91 274.21 301.19 275.38Q301.47 276.54 302.09 277.18Q302.71 277.82 303.55 278.1Q304.39 278.38 305.25 278.38Q307.1 278.38 308.66 277.14Q310.23 275.89 311.41 273.63Q312.6 271.38 313.28 268.35Q313.97 265.32 314.06 261.8Q314.31 256.43 313.5 251.81Q312.68 247.19 310.73 243.49Q308.77 239.8 305.68 237.2Q302.58 234.6 298.33 233.2Q294.08 231.8 288.58 231.8Q283.38 231.8 278.99 233.44Q274.61 235.07 271.15 238.1Q267.69 241.13 265.22 245.3Q262.75 249.46 261.33 254.54Q259.92 259.61 259.66 265.32Q259.36 271.51 260.32 276.47Q261.29 281.43 263.44 285.15Q265.59 288.87 268.81 291.34Q272.03 293.81 276.31 295.05Q280.58 296.3 285.78 296.3Q289.52 296.3 293.41 295.48Q297.3 294.67 300.01 293.51L301.64 300.64Q298.63 302.57 294.12 303.52Q289.61 304.46 285.61 304.46Q278.65 304.46 272.94 302.88Q267.22 301.29 262.86 298.11Q258.5 294.93 255.6 290.22Q252.7 285.52 251.32 279.29Q249.95 273.05 250.25 265.32Q250.55 258.27 252.44 252.06Q254.33 245.86 257.66 240.79Q260.99 235.71 265.63 232.04Q270.27 228.37 276.09 226.39Q281.92 224.41 288.75 224.41Q295.54 224.41 301.06 226.13Q306.58 227.85 310.75 231.1Q314.92 234.34 317.69 238.89Q320.46 243.45 321.73 249.12Q322.99 254.79 322.74 261.37ZM279.72 266.27Q279.51 269.02 279.75 271.14Q279.98 273.27 280.65 274.69Q281.31 276.11 282.41 276.84Q283.51 277.57 285.01 277.57Q285.74 277.57 286.69 277.2Q287.63 276.84 288.62 275.87Q289.61 274.9 290.55 273.12Q291.5 271.34 292.19 268.46L296.18 273.36Q295.19 276.45 293.78 278.77Q292.36 281.09 290.53 282.64Q288.71 284.18 286.49 284.96Q284.28 285.73 281.66 285.73Q278.52 285.73 276.01 284.36Q273.49 282.98 271.78 280.42Q270.06 277.87 269.3 274.28Q268.55 270.69 268.98 266.27Q269.5 261.93 270.77 258.23Q272.03 254.54 273.92 251.63Q275.81 248.73 278.26 246.67Q280.71 244.61 283.61 243.54Q286.51 242.46 289.74 242.46Q294.85 242.46 297.75 243.9Q300.65 245.34 303.27 247.19L298.54 253.89Q297.3 252.77 295.3 251.72Q293.3 250.67 290.55 250.67Q287.97 250.67 286.13 251.68Q284.28 252.69 282.99 254.69Q281.7 256.68 280.91 259.58Q280.11 262.48 279.72 266.27Z"/></svg>
 <div><h1 class="brand">J@<b>IPTV</b></h1><p class="tag" data-t="tag"></p></div>
 <nav class="tabs" role="tablist" aria-label="Idioma / Language / Idioma">
-<button role="tab" data-l="es" aria-selected="false">Castellano</button>
+<button role="tab" data-l="es" aria-selected="false">Español</button>
 <button role="tab" data-l="en" aria-selected="false">English</button>
 <button role="tab" data-l="ca" aria-selected="false">Català</button>
 </nav>
@@ -99,7 +100,7 @@ footer{margin-top:40px;color:var(--muted);font-size:.85rem;text-align:center}
 <div class="card"><h3>Guía de TV</h3><p>Parrilla por horas de todos los canales, con buscador de programas y filtro por franja horaria.</p></div>
 <div class="card"><h3>Películas y Series</h3><p>Carátulas y fichas, Favoritos, Recientes, Continuar viendo y paso al episodio siguiente.</p></div>
 <div class="card"><h3>Control parental</h3><p>PIN para bloquear grupos, canales, películas o series.</p></div>
-<div class="card"><h3>Para cualquier pantalla</h3><p>Dedo, mando de la tele, ratón y teclado. En castellano, inglés y catalán.</p></div>
+<div class="card"><h3>Para cualquier pantalla</h3><p>Dedo, mando de la tele, ratón y teclado. En español, inglés y catalán.</p></div>
 </div>
 <h2>Privacidad</h2>
 <div class="card"><ul>
@@ -196,6 +197,7 @@ function set(l){lang=l;try{localStorage.setItem("jiptv_lang",l)}catch(e){}histor
 document.querySelectorAll("[role=tab]").forEach(b=>{b.addEventListener("click",()=>set(b.dataset.l));
 b.addEventListener("keydown",e=>{const L=["es","en","ca"];let i=L.indexOf(lang);if(e.key==="ArrowRight")i=(i+1)%3;else if(e.key==="ArrowLeft")i=(i+2)%3;else return;e.preventDefault();set(L[i]);document.querySelector('[data-l="'+L[i]+'"]').focus()})});
 lang=pick();render();
+addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(T[h]&&h!==lang)set(h)});
 fetch("https://raw.githubusercontent.com/jaredvillanueva/JIPTV-versions/main/version.json?t="+Math.floor(Date.now()/60000)).then(r=>r.ok?r.json():Promise.reject()).then(j=>{info=j;
 if(j.android&&j.android.url)document.getElementById("aApk").href=j.android.url;if(j.windows&&j.windows.url)document.getElementById("aExe").href=j.windows.url;render()}).catch(()=>{info=false;render()});
 </script>
