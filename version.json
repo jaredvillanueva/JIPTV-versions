@@ -1,0 +1,20 @@
+{
+  "android": {
+    "versionCode": 100,
+    "version": "0.9.9",
+    "url": "https://github.com/jaredvillanueva/JIPTV-versions/releases/download/v0.9.9/JIPTV-v0.9.9.apk",
+    "sha256": "e2f4f9842bc382b25bbeeb9af24eb699fc546d7e218e9c58ecd7cf2f2a6c3d09",
+    "size": 13354029
+  },
+  "windows": {
+    "version": "0.9.9",
+    "url": "https://github.com/jaredvillanueva/JIPTV-versions/releases/download/v0.9.9/JIPTV-v0.9.9-Windows.exe",
+    "sha256": "751e9d3074565673c192a435679e16f844731536edda9a380f8560f51fb30d49",
+    "size": 68862481
+  },
+  "notes": {
+    "es": "",
+    "en": "",
+    "ca": ""
+  }
+}
