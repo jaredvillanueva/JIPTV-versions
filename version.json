@@ -1,20 +1,20 @@
 {
   "android": {
-    "versionCode": 100,
-    "version": "0.9.9",
-    "url": "https://github.com/jaredvillanueva/JIPTV-versions/releases/download/v0.9.9/JIPTV-v0.9.9.apk",
-    "sha256": "e2f4f9842bc382b25bbeeb9af24eb699fc546d7e218e9c58ecd7cf2f2a6c3d09",
-    "size": 13354029
+    "versionCode": 101,
+    "version": "0.9.10",
+    "url": "https://github.com/jaredvillanueva/JIPTV-versions/releases/download/v0.9.10/JIPTV-v0.9.10.apk",
+    "sha256": "8d7ef0681d45aae94821e45c6036333e8505ca36bdfd1cb54af12ef34e36b978",
+    "size": 13354025
   },
   "windows": {
-    "version": "0.9.9",
-    "url": "https://github.com/jaredvillanueva/JIPTV-versions/releases/download/v0.9.9/JIPTV-v0.9.9-Windows.exe",
-    "sha256": "751e9d3074565673c192a435679e16f844731536edda9a380f8560f51fb30d49",
-    "size": 68862481
+    "version": "0.9.10",
+    "url": "https://github.com/jaredvillanueva/JIPTV-versions/releases/download/v0.9.10/JIPTV-v0.9.10-Windows.exe",
+    "sha256": "0ec463d0058ccf3f20b259fa0ce6b8d62da9b3ebefefe7ff0246aaa462be0e30",
+    "size": 68856536
   },
   "notes": {
-    "es": "",
-    "en": "",
-    "ca": ""
+    "es": "Primera actualización: ajuste de botones",
+    "en": "First update",
+    "ca": "Primera actualització: ajustament botons"
   }
 }
